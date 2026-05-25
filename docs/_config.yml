@@ -1,0 +1,18 @@
+title: Privacy Policies — Shinsuke Morikawa
+description: Privacy policies for apps developed by Shinsuke Morikawa.
+theme: jekyll-theme-cayman
+
+# Markdown engine
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+# URL を拡張子なしに整える (Jekyll デフォルトの permalink)
+permalink: pretty
+
+# 除外
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
